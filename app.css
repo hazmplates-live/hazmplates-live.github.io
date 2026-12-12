@@ -13,45 +13,36 @@ html,body,#root{margin:0;min-height:100%;background:#0c0518}.lg-root{font-family
 
 @media (min-width:651px){.bgv-6 .lg-shade::after{mask-image:linear-gradient(90deg,transparent,#000 19%,#000 81%,transparent),linear-gradient(180deg,transparent 17%,#000 50%);mask-composite:intersect}}
 
-/* Chrome / ice blue auction accents; background imagery and plate artwork stay distinct. */
-.lg-brand-en{background:linear-gradient(180deg,#fff,#eef7ff 30%,#adcadf 74%,#7295ba);-webkit-background-clip:text;background-clip:text}
-.bgv-1 .lg-brand-en{background:linear-gradient(180deg,#fff,#eef7ff 42%,#83caff 90%);-webkit-background-clip:text;background-clip:text}
-.bgv-5 .lg-brand-en{background:linear-gradient(180deg,#345d7d,#1b3954 58%,#12293e);-webkit-background-clip:text;background-clip:text}
-.lg-crown stop:nth-of-type(1){stop-color:#f6fcff}.lg-crown stop:nth-of-type(2){stop-color:#b0d9f7}.lg-crown stop:nth-of-type(3){stop-color:#477dad}
-.lg-live,.lg-appr,.bgv-1 .lg-appr{color:#eef7ff;text-shadow:0 2px 3px #071222}
-.bgv-1 .lg-appr{text-shadow:1px 0 #071222,-1px 0 #071222,0 1px #071222,0 -1px #071222,0 2px 4px #071222}
-.lg-live i{background:linear-gradient(90deg,transparent,#83caff,transparent)}
-.bgv-5 .lg-live,.bgv-5 .lg-appr{color:#254660;text-shadow:none}
-.bgv-5 .lg-live i{background:linear-gradient(90deg,transparent,#456783,transparent)}
-.lg-appr-in{color:#eef7ff;border-color:#83caff}
-.lg-timer,.bgv-1 .lg-timer{background:#0c1b2beb;border-color:#6faddb;box-shadow:0 3px 14px #05172680}
-.bgv-5 .lg-timer{background:#0c1b2beb}
-.lg-timer-label,.bgv-1 .lg-timer-label{color:#deeeff}
-.lg-timer-bar i{background:linear-gradient(90deg,#4099e6,#eef7ff)}
-.lg-timer.is-hot,.lg-timer.is-done,.bgv-1 .lg-timer.is-hot,.bgv-1 .lg-timer.is-done{border-color:#ff3b4e}
-.lg-timer.is-done,.bgv-1 .lg-timer.is-done{background:#780814cc}
-.lg-timer.is-hot .lg-timer-bar i{background:#e3192b}
-.lg-logbtn,.lg-logpanel{background:#0b1b2ef2;color:#eef7ff;border-color:#6faddb}
-.lg-logbtn b,.lg-logbtn.is-on{background:#83caff;color:#071625}
-.lg-logbtn.is-on b{background:#1b3954;color:#eef7ff}
-.lg-loghead{color:#eef7ff;border-bottom-color:#4099e680}
-.lg-loghead em,.lg-logem,.lg-logempty,.lg-logrow i{color:#c1ddf5}
-.lg-logrow:not(.is-sold) u{background:#4099e643;color:#eef7ff}
-.lg-pop,.lg-pop button:not(.lg-soldbtn),.lg-pop .lg-input{border-color:#6faddb}
-.lg-pop button:not(.lg-soldbtn){color:#eef7ff}
-.lg-pop button.is-on:not(.lg-soldbtn){background:#83caff;color:#071625}
-.lg-bgs button{border-color:#6faddb}
-.lg-bgs button.is-on{border-color:#fff;box-shadow:0 0 0 2px #83caff}
+/* Chrome and ice-blue accents are exclusive to the racing background. */
+.bgv-6 .lg-brand-en{background:linear-gradient(180deg,#fff,#eef7ff 30%,#adcadf 74%,#7295ba);-webkit-background-clip:text;background-clip:text}
+.bgv-6 .lg-appr{color:#eef7ff;text-shadow:0 2px 3px #071222}
+.bgv-6 .lg-appr-in{color:#eef7ff;border-color:#83caff}
+.bgv-6 .lg-timer{background:#0c1b2beb;border-color:#6faddb;box-shadow:0 3px 14px #05172680}
+.bgv-6 .lg-timer-label{color:#deeeff}
+.bgv-6 .lg-timer-bar i{background:linear-gradient(90deg,#4099e6,#eef7ff)}
+.bgv-6 .lg-timer.is-hot, .bgv-6 .lg-timer.is-done{border-color:#ff3b4e}
+.bgv-6 .lg-timer.is-done{background:#780814cc}
+.bgv-6 .lg-timer.is-hot .lg-timer-bar i{background:#e3192b}
+.bgv-6 .lg-logbtn, .bgv-6 .lg-logpanel{background:#0b1b2ef2;color:#eef7ff;border-color:#6faddb}
+.bgv-6 .lg-logbtn b, .bgv-6 .lg-logbtn.is-on{background:#83caff;color:#071625}
+.bgv-6 .lg-logbtn.is-on b{background:#1b3954;color:#eef7ff}
+.bgv-6 .lg-loghead{color:#eef7ff;border-bottom-color:#4099e680}
+.bgv-6 .lg-loghead em, .bgv-6 .lg-logem, .bgv-6 .lg-logempty, .bgv-6 .lg-logrow i{color:#c1ddf5}
+.bgv-6 .lg-logrow:not(.is-sold) u{background:#4099e643;color:#eef7ff}
+.bgv-6 .lg-pop, .bgv-6 .lg-pop button:not(.lg-soldbtn), .bgv-6 .lg-pop .lg-input{border-color:#6faddb}
+.bgv-6 .lg-pop button:not(.lg-soldbtn){color:#eef7ff}
+.bgv-6 .lg-pop button.is-on:not(.lg-soldbtn){background:#83caff;color:#071625}
+.bgv-6 .lg-bgs button{border-color:#6faddb}
+.bgv-6 .lg-bgs button.is-on{border-color:#fff;box-shadow:0 0 0 2px #83caff}
 .lg-bgs button:last-child{background:linear-gradient(145deg,#0d1c30 18%,#367bb8 40%,#f3f8ff 51%,#db394f 63%,#0d1c30 82%) !important}
-.lg-timer.is-idle .lg-timer-digits{opacity:.94}
+.bgv-6 .lg-timer.is-idle .lg-timer-digits{opacity:.94}
 /* The car theme meets the bottom of the display even on tall phone viewports. */
 .lg-stage.bgv-6{height:100vh;height:100dvh;min-height:0;aspect-ratio:auto}
 .bgv-6 .lg-shade::after{background-position:center bottom;background-size:min(100%, max(1220px, 135dvh)) auto}
 @media (max-width:650px){.bgv-6 .lg-shade::after{background-size:auto min(55%, calc(100vw / 1.02));background-position:center bottom;mask-image:linear-gradient(180deg,transparent 47%,#000 68%)}}
 @media (max-width:650px){.bgv-6 .lg-shade::after{mask-image:linear-gradient(180deg,transparent 55%,#000 74%)}}
 
-/* Keep the live display focused on the editable plate. */
-.lg-brand .lg-crown,.lg-brand .lg-live{display:none}
-.lg-plates.n1{width:97%}
+/* Single-plate racing layout, with a full-width plate on phones. */
+.bgv-6 .lg-brand .lg-crown,.bgv-6 .lg-brand .lg-live{display:none}
 .bgv-6 .lg-plates.n1{width:78%}
 @media (max-width:650px){.bgv-6 .lg-plates.n1{width:100%}}
