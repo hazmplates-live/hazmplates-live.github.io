@@ -49,3 +49,9 @@ html,body,#root{margin:0;min-height:100%;background:#0c0518}.lg-root{font-family
 .bgv-6 .lg-shade::after{background-position:center bottom;background-size:min(100%, max(1220px, 135dvh)) auto}
 @media (max-width:650px){.bgv-6 .lg-shade::after{background-size:auto min(55%, calc(100vw / 1.02));background-position:center bottom;mask-image:linear-gradient(180deg,transparent 47%,#000 68%)}}
 @media (max-width:650px){.bgv-6 .lg-shade::after{mask-image:linear-gradient(180deg,transparent 55%,#000 74%)}}
+
+/* Keep the live display focused on the editable plate. */
+.lg-brand .lg-crown,.lg-brand .lg-live{display:none}
+.lg-plates.n1{width:97%}
+.bgv-6 .lg-plates.n1{width:78%}
+@media (max-width:650px){.bgv-6 .lg-plates.n1{width:100%}}
