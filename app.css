@@ -46,3 +46,30 @@ html,body,#root{margin:0;min-height:100%;background:#0c0518}.lg-root{font-family
 .bgv-6 .lg-brand .lg-crown,.bgv-6 .lg-brand .lg-live{display:none}
 .bgv-6 .lg-plates.n1{width:78%}
 @media (max-width:650px){.bgv-6 .lg-plates.n1{width:100%}}
+
+/* Racing theme only: momentary accents outside the plate face and text. */
+.bgv-6 .hz-edge-sweep{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none;z-index:2}
+.bgv-6 .hz-edge-sweep::before{content:"";position:absolute;bottom:0;left:0;height:clamp(3px,.55vw,7px);width:38%;opacity:0;background:linear-gradient(90deg,transparent,#2f9fff 29%,#a8e8ff 54%,#f3fbff 66%,transparent);box-shadow:0 0 9px #1894e9,0 -1px 16px #52c3ff;animation:hz-edge 1.12s cubic-bezier(.36,.14,.38,1) both}
+@keyframes hz-edge{0%{transform:translateX(-110%);opacity:0}19%{opacity:1}76%{opacity:.93}100%{transform:translateX(280%);opacity:0}}
+.bgv-6 .hz-car-fx{position:absolute;bottom:0;left:50%;width:min(100%,max(1220px,135dvh));aspect-ratio:16 / 9;transform:translateX(-50%);overflow:hidden;pointer-events:none}
+@media(max-width:650px){.bgv-6 .hz-car-fx{width:auto;height:min(55%,calc(100vw / 1.02));aspect-ratio:16 / 9}}
+.bgv-6 .hz-car-reflection{animation:hz-hood 1.05s .13s cubic-bezier(.35,.05,.38,1) both}
+@keyframes hz-hood{0%{transform:translateX(-120px) skewX(-12deg);opacity:0}22%{opacity:.92}70%{opacity:.82}100%{transform:translateX(290px) skewX(-12deg);opacity:0}}
+.bgv-6 .hz-sale-timer.is-hot:not(.hz-countdown){border-color:#6faddb}
+.bgv-6 .hz-sale-timer.is-hot:not(.hz-countdown) .lg-timer-bar i{background:linear-gradient(90deg,#4099e6,#eef7ff)}
+.bgv-6 .hz-sale-timer.is-hot .lg-timer-digits{animation:none;color:#fff;opacity:1}
+.bgv-6 .hz-sale-timer.hz-countdown{position:relative;border-color:#ff536a;box-shadow:0 3px 14px #071322;background:#211726}
+.bgv-6 .hz-sale-timer.hz-countdown::after{position:absolute;inset:-2px;content:"";border-radius:inherit;pointer-events:none;box-shadow:0 0 9px 2px #ff465b9c,0 0 21px 4px #d824472e;animation:hz-timer 1s ease-in-out infinite}
+@keyframes hz-timer{0%,100%{opacity:.24}45%{opacity:.94}}
+.bgv-6 .hz-lamps{animation:hz-lamps .80s .03s ease-out both}
+@keyframes hz-lamps{0%{opacity:0}28%{opacity:1}57%{opacity:.44}100%{opacity:0}}
+.bgv-6 .lg-soldword{position:relative;isolation:isolate}
+.bgv-6 .lg-soldword .hz-sold-chrome{position:absolute;inset:0;z-index:-1;margin:0;border-radius:9px;overflow:hidden;pointer-events:none}
+.bgv-6 .hz-sold-chrome::before{content:"";position:absolute;inset:0 auto 0 0;width:48%;background:linear-gradient(105deg,transparent 5%,#7da7c22c 35%,#d9ecf879 52%,#8baabd37 67%,transparent 95%);animation:hz-chrome 1.04s .08s ease-out both}
+@keyframes hz-chrome{0%{transform:translateX(-105%);opacity:0}28%{opacity:.88}70%{opacity:.68}100%{transform:translateX(220%);opacity:0}}
+@media(prefers-reduced-motion:reduce){
+ .bgv-6 .hz-edge-sweep,.bgv-6 .hz-car-fx,.bgv-6 .hz-sold-chrome{display:none}
+ .bgv-6 .hz-sale-timer.hz-countdown::after{animation:none;opacity:.65}
+}
+/* Keep the sold word facing the viewer for the chrome pass, then resume its original spin. */
+.bgv-6 .lg-soldword:has(.hz-sold-chrome){animation:none}
